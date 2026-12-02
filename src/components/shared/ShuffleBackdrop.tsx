@@ -34,9 +34,8 @@ export default function ShuffleBackdrop({
 
   useEffect(() => {
     if (slides.length <= 1) return;
-    order.current = reshuffle(slides);
-    cursor.current = 0;
-    onActiveChange?.(slides.indexOf(order.current[0]));
+    order.current = reshuffle(slides, slides[0]);
+    cursor.current = -1;
     const id = setInterval(() => {
       cursor.current += 1;
       if (cursor.current >= order.current.length) {

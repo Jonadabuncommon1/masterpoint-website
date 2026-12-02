@@ -2,7 +2,6 @@ import Link from "next/link";
 import Image from "next/image";
 import Container from "@/components/shared/Container";
 import { whatsappLink } from "@/lib/whatsapp";
-import { company } from "@/data/company";
 
 export default function CTABanner() {
   return (

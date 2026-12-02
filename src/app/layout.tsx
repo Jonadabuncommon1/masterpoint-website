@@ -5,7 +5,6 @@ import Header from "@/components/layout/Header";
 import ConditionalFooter from "@/components/layout/ConditionalFooter";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import { CartProvider } from "@/components/shop/CartContext";
-import { company } from "@/data/company";
 
 const inter = Inter({
   variable: "--font-inter",

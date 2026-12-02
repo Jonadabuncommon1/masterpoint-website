@@ -233,9 +233,16 @@ function ToolCard({ item, accent, idx }: { item: ToolItem; accent: "orange" | "b
         )}
 
         {item.requestPicture && hasMedia && (
-          <p className={`mt-1 inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[9px] font-semibold ${styles.badge}`}>
+          <a
+            href={whatsappLink(
+              `Hello Masterpoint, please send a picture of: ${item.name} (${item.price} ${item.unit}).`
+            )}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`mt-1 inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[9px] font-semibold ${styles.badge}`}
+          >
             Request Picture
-          </p>
+          </a>
         )}
 
         <button
