@@ -4,7 +4,7 @@ export const company = {
   slogan: "Meeting the test of eternal beauty.",
   founded: 2014,
   yearsExperience: 12,
-  email: "masterpointresourcsltd@gmail.com",
+  email: "masterpointmultiresourcesnig@gmail.com",
   phones: [
     { display: "0705 338 1665", tel: "+2347053381665", whatsapp: "2347053381665" },
     { display: "0808 822 9011", tel: "+2348088229011", whatsapp: "2348088229011" },
