@@ -19,6 +19,18 @@
   --color-brand-rust-light: #6b2e08;
   --color-brand-navy: #0b2a4a;
   --color-brand-navy-light: #123a63;
+
+  /* Figma design tokens */
+  --color-mp-ivory: #f3f0e8;
+  --color-mp-sandstone: #e4dfd5;
+  --color-mp-burnt: #b8400a;
+  --color-mp-orange: #fc5105;
+  --color-mp-amber: #f67e11;
+  --color-mp-peach: #ffdfc1;
+  --color-mp-graphite: #454644;
+  --color-mp-concrete: #696763;
+  --color-mp-charcoal: #313131;
+  --color-mp-black: #101010;
 }
 
 @theme inline {
@@ -38,8 +50,18 @@
   --color-brand-rust-light: var(--color-brand-rust-light);
   --color-brand-navy: var(--color-brand-navy);
   --color-brand-navy-light: var(--color-brand-navy-light);
-  --font-sans: var(--font-inter);
-  --font-heading: var(--font-oswald);
+  --color-mp-ivory: var(--color-mp-ivory);
+  --color-mp-sandstone: var(--color-mp-sandstone);
+  --color-mp-burnt: var(--color-mp-burnt);
+  --color-mp-orange: var(--color-mp-orange);
+  --color-mp-amber: var(--color-mp-amber);
+  --color-mp-peach: var(--color-mp-peach);
+  --color-mp-graphite: var(--color-mp-graphite);
+  --color-mp-concrete: var(--color-mp-concrete);
+  --color-mp-charcoal: var(--color-mp-charcoal);
+  --color-mp-black: var(--color-mp-black);
+  --font-sans: var(--font-dm-sans);
+  --font-heading: var(--font-bricolage);
   --font-engineering: var(--font-rajdhani);
 }
 
@@ -96,6 +118,33 @@ h1, h2, h3, h4, h5, h6 {
 @keyframes cta-glow {
   0%, 100% { box-shadow: 0 0 6px 0px rgba(255, 107, 0, 0.5); }
   50% { box-shadow: 0 0 22px 6px rgba(255, 107, 0, 0.9); }
+}
+
+@keyframes hero-drift {
+  0%, 100% { transform: scale(1) translate3d(0, 0, 0); }
+  33% { transform: scale(1.09) translate3d(-2.2%, -1.5%, 0); }
+  66% { transform: scale(1.12) translate3d(1.5%, -2.5%, 0); }
+}
+
+@keyframes whatsapp-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45); }
+  70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-drift,
+  .animate-whatsapp-pulse {
+    animation: none !important;
+  }
+}
+
+.animate-hero-drift {
+  animation: hero-drift 10s ease-in-out infinite;
+}
+
+.animate-whatsapp-pulse {
+  animation: whatsapp-pulse 2.6s ease-out infinite;
 }
 
 .text-balance {

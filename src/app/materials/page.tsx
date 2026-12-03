@@ -14,8 +14,9 @@ export const metadata: Metadata = {
 export default function MaterialsPage() {
   return (
     <>
-      <section className="bg-brand-dark py-20 sm:py-28">
-        <Container>
+      <section className="relative overflow-hidden bg-brand-dark py-20 sm:py-28">
+        <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-brand-orange/10 blur-3xl" />
+        <Container className="relative">
           <span className="text-sm font-bold uppercase tracking-widest text-brand-orange">
             Building Materials Supply
           </span>

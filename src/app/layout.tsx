@@ -1,21 +1,24 @@
 import type { Metadata } from "next";
-import { Inter, Oswald, Rajdhani } from "next/font/google";
+import { Bricolage_Grotesque, DM_Sans, Rajdhani } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import ConditionalFooter from "@/components/layout/ConditionalFooter";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import { CartProvider } from "@/components/shop/CartContext";
+import { MotionProvider } from "@/components/shared/MotionPrimitives";
 
-const inter = Inter({
-  variable: "--font-inter",
+const dmSans = DM_Sans({
+  variable: "--font-dm-sans",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  style: ["normal", "italic"],
   display: "swap",
 });
 
-const oswald = Oswald({
-  variable: "--font-oswald",
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-bricolage",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["600", "700", "800"],
   display: "swap",
 });
 
@@ -66,14 +69,16 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-GB" className={`${inter.variable} ${oswald.variable} ${rajdhani.variable} h-full antialiased`}>
+    <html lang="en-GB" className={`${dmSans.variable} ${bricolage.variable} ${rajdhani.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-white text-brand-dark">
-        <CartProvider>
-          <Header />
-          <main className="flex-1">{children}</main>
-          <ConditionalFooter />
-          <WhatsAppButton />
-        </CartProvider>
+        <MotionProvider>
+          <CartProvider>
+            <Header />
+            <main className="flex-1">{children}</main>
+            <ConditionalFooter />
+            <WhatsAppButton />
+          </CartProvider>
+        </MotionProvider>
       </body>
     </html>
   );

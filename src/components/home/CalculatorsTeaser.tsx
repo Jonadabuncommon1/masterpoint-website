@@ -1,69 +1,84 @@
 import Link from "next/link";
-import ShuffleBackdrop from "@/components/shared/ShuffleBackdrop";
-import Container from "@/components/shared/Container";
-import { calculatorsSlideshow } from "@/data/hero";
+import Image from "next/image";
+import { Reveal, StaggerContainer, StaggerItem } from "@/components/shared/MotionPrimitives";
 
 const TOOLS = [
   {
     title: "Building Material Cost Estimator",
-    body: "Get an instant, indicative cost estimate for your project before you speak to us.",
+    description: "Get an instant, indicative cost estimate for your project before you speak to us",
     href: "/calculators#cost-estimator",
-    icon: "M9 3h6l1 4H8l1-4ZM4 21h16M6 21V9h12v12",
+    icon: "/images/figma/imgGroup5.svg",
+    offset: "",
   },
   {
     title: "Cement & Block Quantity Calculator",
-    body: "Work out how much cement and how many blocks your build will need.",
+    description: "Work out how many blocks and how much cement your building will need.",
     href: "/calculators#quantity-calculator",
-    icon: "M3 3h8v8H3V3Zm10 0h8v5h-8V3ZM3 13h8v8H3v-8Zm10 3h8v5h-8v-5Z",
+    icon: "/images/figma/imgCircumCalculator1.svg",
+    offset: "lg:mt-24",
   },
 ];
 
 export default function CalculatorsTeaser() {
   return (
-    <section className="bg-brand-blue py-16 sm:py-20">
-      <Container>
-        <div className="flex flex-col items-stretch gap-10 lg:flex-row">
-          <div className="w-full lg:flex-1">
-            <span className="text-sm font-extrabold uppercase tracking-widest text-white">
-              Free Interactive Tools
-            </span>
-            <h2 className="mt-3 text-balance font-heading text-3xl font-bold uppercase text-white antialiased sm:text-4xl">
-              Know Your Numbers Before You Hire a Contractor
-            </h2>
-            <p className="mt-4 max-w-xl font-medium text-white antialiased">
-              Two free tools to help you budget accurately and understand your build costs before
-              you spend a single naira.
-            </p>
+    <section className="relative overflow-hidden bg-[#b8400a] py-14 sm:py-16 lg:min-h-[494px]">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 opacity-70 mix-blend-overlay"
+      >
+        <Image
+          src="/images/figma/imgImage9.webp"
+          alt=""
+          fill
+          sizes="100vw"
+          className="-scale-y-100 rotate-180 object-cover opacity-80"
+        />
+      </div>
 
-            <div className="mt-8 grid w-full grid-cols-1 gap-4 sm:grid-cols-2">
-              {TOOLS.map((tool) => (
-                <Link
-                  key={tool.title}
-                  href={tool.href}
-                  className="group flex flex-col rounded-xl bg-white p-6 shadow-lg transition-transform hover:-translate-y-1"
-                >
-                  <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-brand-blue/10 text-brand-blue">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                      <path strokeLinecap="round" strokeLinejoin="round" d={tool.icon} />
-                    </svg>
-                  </div>
-                  <h3 className="mt-4 font-heading text-base font-semibold text-brand-dark">{tool.title}</h3>
-                  <p className="mt-2 text-sm text-brand-dark/60">{tool.body}</p>
-                  <span className="mt-4 text-sm font-bold text-brand-blue group-hover:text-brand-blue-dark">
-                    Try it now →
-                  </span>
-                </Link>
-              ))}
+      <div className="relative mx-auto max-w-[1440px] px-6 sm:px-10 lg:px-[101px]">
+        <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[1.05fr_1fr] lg:gap-12">
+          <Reveal>
+            <div className="inline-flex items-center gap-[10px] py-[10px]">
+              <img src="/images/figma/imgLine3.svg" alt="" className="h-[24px] w-[1px] rotate-90" />
+              <span className="text-[18px] font-light uppercase tracking-wide text-[#e4dfd5] sm:text-[20px]">
+                PROJECT PLANNING TOOLS
+              </span>
             </div>
-          </div>
 
-          {/* Sliding gallery of equipment/PPE photos, same height as the
-              column on the left, changing every 2 seconds. */}
-          <div className="relative h-64 w-full overflow-hidden rounded-2xl sm:h-80 lg:h-auto lg:w-[420px] lg:shrink-0">
-            <ShuffleBackdrop slides={calculatorsSlideshow} intervalMs={2000} />
-          </div>
+            <h2 className="font-heading mt-8 max-w-[597px] text-[36px] font-extrabold leading-[1.12] text-[#e4dfd5] sm:text-[50px] lg:text-[60px]">
+              Take the guesswork out of building.
+            </h2>
+
+            <p className="mt-5 max-w-[545px] text-[18px] font-medium leading-normal text-[#e4dfd5] sm:text-[20px]">
+              Use our practical planning tools to estimate project costs and calculate material
+              quantities before you get started.
+            </p>
+          </Reveal>
+
+          <StaggerContainer className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:gap-[22px]">
+            {TOOLS.map((tool) => (
+              <StaggerItem key={tool.title} className={tool.offset}>
+                <Link
+                  href={tool.href}
+                  className="group flex min-h-[278px] flex-col rounded-[15px] bg-[#e4dfd5] p-7 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl"
+                >
+                  <img
+                    src={tool.icon}
+                    alt=""
+                    className="size-[50px] shrink-0 transition-transform duration-300 group-hover:scale-110"
+                  />
+                  <h3 className="font-heading mt-5 text-[22px] font-bold leading-snug text-[#313131]">
+                    {tool.title}
+                  </h3>
+                  <p className="mt-3 text-[18px] font-normal leading-normal text-[#101010]">
+                    {tool.description}
+                  </p>
+                </Link>
+              </StaggerItem>
+            ))}
+          </StaggerContainer>
         </div>
-      </Container>
+      </div>
     </section>
   );
 }

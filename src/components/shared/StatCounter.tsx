@@ -4,10 +4,12 @@ import { useEffect, useRef, useState } from "react";
 
 export default function StatCounter({
   value,
+  prefix = "",
   suffix = "",
   duration = 1600,
 }: {
   value: number;
+  prefix?: string;
   suffix?: string;
   duration?: number;
 }) {
@@ -44,6 +46,7 @@ export default function StatCounter({
 
   return (
     <span ref={ref}>
+      {prefix}
       {display}
       {suffix}
     </span>

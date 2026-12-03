@@ -20,8 +20,9 @@ export default function CartPage() {
 
   return (
     <>
-      <section className="bg-brand-dark py-16 sm:py-20">
-        <Container>
+      <section className="relative overflow-hidden bg-brand-dark py-16 sm:py-20">
+        <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-brand-orange/10 blur-3xl" />
+        <Container className="relative">
           <span className="text-sm font-bold uppercase tracking-widest text-brand-orange">Order List</span>
           <h1 className="mt-4 font-heading text-3xl font-bold uppercase text-white sm:text-4xl">
             Your Materials Order

@@ -13,8 +13,9 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
-      <section className="bg-brand-dark py-20 sm:py-28">
-        <Container>
+      <section className="relative overflow-hidden bg-brand-dark py-20 sm:py-28">
+        <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-brand-orange/10 blur-3xl" />
+        <Container className="relative">
           <span className="text-sm font-bold uppercase tracking-widest text-brand-orange">Contact Us</span>
           <h1 className="mt-4 max-w-2xl text-balance font-heading text-4xl font-bold uppercase text-white sm:text-5xl">
             Let&apos;s Talk About Your Project

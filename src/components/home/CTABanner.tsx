@@ -1,48 +1,51 @@
-import Link from "next/link";
 import Image from "next/image";
-import Container from "@/components/shared/Container";
 import { whatsappLink } from "@/lib/whatsapp";
+import { Reveal } from "@/components/shared/MotionPrimitives";
 
 export default function CTABanner() {
   return (
-    <section className="relative overflow-hidden bg-brand-rust py-16 sm:py-20">
-      <Image
-        src="/images/hero/section-cta-banner.jpg"
-        alt=""
-        fill
-        sizes="100vw"
-        className="object-cover object-center pointer-events-none select-none"
-      />
-      <div className="absolute inset-0 bg-gradient-to-r from-brand-rust/95 via-brand-rust/70 to-brand-rust/40" />
-
-      <Container className="relative flex flex-col items-center gap-8 text-center lg:flex-row lg:justify-between lg:text-left">
-        <div className="max-w-xl">
-          <h2 className="text-balance font-engineering text-3xl font-bold uppercase tracking-wide text-white sm:text-4xl">
-            Don&apos;t Hand Your Build to the Wrong Contractor
-          </h2>
-          <p className="mt-4 text-white/80">
-            The wrong contractor costs money, time and peace of mind. Speak to our certified team
-            today for a free consultation, or request a direct quote on building materials for your
-            site.
-          </p>
+    <section className="bg-[#f3f0e8] px-6 pb-16 sm:px-10 sm:pb-24 lg:px-[100px]">
+      <Reveal className="relative mx-auto max-w-[1236px] overflow-hidden rounded-[10px] bg-[#454644] px-6 py-14 text-center sm:px-12 sm:py-20">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 mix-blend-multiply"
+        >
+          <Image
+            src="/images/figma/imgImage5.webp"
+            alt=""
+            fill
+            sizes="100vw"
+            className="object-cover"
+          />
         </div>
-        <div className="flex flex-col gap-4 sm:flex-row">
-          <Link
-            href="/contact"
-            className="rounded-full bg-brand-orange px-8 py-3.5 text-center text-sm font-bold uppercase tracking-wide text-white shadow-[0_0_25px_rgba(255,107,0,0.65)] transition-all hover:scale-[1.04] hover:bg-brand-orange-dark hover:shadow-[0_0_38px_rgba(255,107,0,0.9)]"
-          >
-            Request a Quote
-          </Link>
+
+        <div className="relative flex flex-col items-center">
+          <h2 className="font-heading max-w-[850px] text-[32px] font-extrabold leading-[1.15] text-[#fc5105] sm:text-[42px] lg:text-[50px]">
+            Every great project starts with the right partner.
+          </h2>
+
+          <p className="mt-5 max-w-[575px] text-[18px] font-medium leading-normal text-[#e4dfd5] sm:text-[20px]">
+            Whether you&apos;re planning a construction project or sourcing building materials,
+            let&apos;s help you take the next step.
+          </p>
+
           <a
-            href={whatsappLink("Hello Masterpoint, I would like to make an enquiry about a project.")}
+            href={whatsappLink(
+              "Hello Masterpoint, I would like to make an enquiry about a project."
+            )}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full border-2 border-brand-blue bg-brand-blue/10 px-8 py-3.5 text-center text-sm font-bold uppercase tracking-wide text-white shadow-[0_0_25px_rgba(0,168,255,0.55)] transition-all hover:scale-[1.04] hover:bg-brand-blue hover:shadow-[0_0_38px_rgba(0,168,255,0.85)]"
+            className="mt-8 inline-flex w-full max-w-[466px] items-center justify-center gap-[10px] rounded-[10px] bg-[#e4dfd5] px-[20px] py-[15px] text-[18px] font-semibold text-[#454644] transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-lg active:translate-y-0 active:scale-[0.98] sm:text-[20px]"
           >
-            Chat on WhatsApp
+            <img
+              src="/images/figma/imgLogosWhatsappIcon.svg"
+              alt=""
+              className="size-[20px] shrink-0"
+            />
+            <span>Get in Touch</span>
           </a>
         </div>
-      </Container>
+      </Reveal>
     </section>
   );
 }
