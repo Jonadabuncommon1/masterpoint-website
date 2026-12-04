@@ -35,8 +35,8 @@ const siteUrl = "https://masterpointresources.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Masterpoint Resources | Building Contractor and Materials Supplier, Nigeria",
-    template: "%s | Masterpoint Resources",
+    default: "Masterpoint Resources Ltd | Building Contractor and Materials Supplier, Nigeria",
+    template: "%s | Masterpoint Resources Ltd",
   },
   description:
     "Nigeria's trusted building contractor and building materials supplier. We deliver structural construction, finishing works, roofing, stamped concrete, and direct-source materials to your site, nationwide. 12 years of certified experience. Get a quote today.",
@@ -57,11 +57,11 @@ export const metadata: Metadata = {
     apple: "/images/logo/masterpoint-icon.png",
   },
   openGraph: {
-    title: "Masterpoint Resources | Building Contractor and Materials Supplier, Nigeria",
+    title: "Masterpoint Resources Ltd | Building Contractor and Materials Supplier, Nigeria",
     description:
       "Nigeria's trusted building contractor and building materials supplier. Structural construction, finishing works, and direct-source materials delivered nationwide. 12 years of certified experience.",
     url: siteUrl,
-    siteName: "Masterpoint Resources",
+    siteName: "Masterpoint Resources Ltd",
     locale: "en_GB",
     type: "website",
   },

@@ -142,7 +142,7 @@ export default function Footer() {
         <Reveal delay={0.15} className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-[20px]">
           <img
             src="/images/figma/imgFrame.svg"
-            alt="Masterpoint Resources"
+            alt="Masterpoint Resources Ltd"
             className="h-[70px] w-auto sm:h-[85px]"
           />
           <div className="flex items-center gap-[10px]">

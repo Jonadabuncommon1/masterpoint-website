@@ -7,7 +7,7 @@ import { whatsappLink } from "@/lib/whatsapp";
 export const metadata: Metadata = {
   title: "Contact Us | Get a Quote from Our Building Contractor Team",
   description:
-    "Ready to start your project? Contact Masterpoint Resources, Nigeria's building contractor and materials supplier. Call, WhatsApp, or visit our Nsukka office. We respond quickly.",
+    "Ready to start your project? Contact Masterpoint Resources Ltd, Nigeria's building contractor and materials supplier. Call, WhatsApp, or visit our Nsukka office. We respond quickly.",
 };
 
 export default function ContactPage() {

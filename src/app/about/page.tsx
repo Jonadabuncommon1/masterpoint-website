@@ -9,7 +9,7 @@ import { safetyStandards } from "@/data/services";
 export const metadata: Metadata = {
   title: "About Us | Nigeria's Certified Building Contractor",
   description:
-    "Masterpoint Resources is a certified building contractor and building materials supplier with 12 years of experience across Nigeria. From Enugu to Lagos, we build and supply. Meet the team behind the work.",
+    "Masterpoint Resources Ltd is a certified building contractor and building materials supplier with 12 years of experience across Nigeria. From Enugu to Lagos, we build and supply. Meet the team behind the work.",
 };
 
 const DIFFERENTIATORS = [

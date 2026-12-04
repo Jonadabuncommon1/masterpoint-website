@@ -33,7 +33,7 @@ export default function FlutterwaveCheckout({ defaultAmount = 0 }: { defaultAmou
       payment_options: "card,banktransfer,ussd",
       customer: { email, phone_number: phone, name },
       customizations: {
-        title: "Masterpoint Resources",
+        title: "Masterpoint Resources Ltd",
         description: "Payment for construction materials / project deposit",
         logo: typeof window !== "undefined" ? `${window.location.origin}/images/logo/masterpoint-icon.png` : undefined,
       },

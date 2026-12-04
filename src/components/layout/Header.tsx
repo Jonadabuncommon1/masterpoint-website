@@ -60,11 +60,11 @@ export default function Header() {
         <Link
           href="/"
           className="flex shrink-0 items-center"
-          aria-label="Masterpoint Resources home"
+          aria-label="Masterpoint Resources Ltd home"
         >
           <img
             src="/images/figma/imgFrame1.svg"
-            alt="Masterpoint Resources"
+            alt="Masterpoint Resources Ltd"
             className="h-12 w-auto sm:h-16 xl:h-[106px]"
           />
         </Link>

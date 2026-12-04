@@ -5,7 +5,7 @@ import ProjectsGallery from "@/components/projects/ProjectsGallery";
 export const metadata: Metadata = {
   title: "Our Projects | Building Contractor Portfolio, Nationwide",
   description:
-    "See the work of a building contractor who delivers. Browse Masterpoint Resources's portfolio of residential, commercial, structural, and estate infrastructure projects across Nigeria.",
+    "See the work of a building contractor who delivers. Browse Masterpoint Resources Ltd's portfolio of residential, commercial, structural, and estate infrastructure projects across Nigeria.",
 };
 
 export default function ProjectsPage() {

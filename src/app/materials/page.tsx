@@ -8,7 +8,7 @@ import { deliveryTerms, materialsNote } from "@/data/materials";
 export const metadata: Metadata = {
   title: "Building Materials Shop | Order Online, Delivered Nationwide",
   description:
-    "Buy cement, steel, blocks, roofing sheets, tiles, and more directly from Nigeria's trusted building materials supplier. Masterpoint Resources delivers to your site, nationwide. Order online today.",
+    "Buy cement, steel, blocks, roofing sheets, tiles, and more directly from Nigeria's trusted building materials supplier. Masterpoint Resources Ltd delivers to your site, nationwide. Order online today.",
 };
 
 export default function MaterialsPage() {
