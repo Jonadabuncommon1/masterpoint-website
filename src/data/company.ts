@@ -1,5 +1,5 @@
 export const company = {
-  legalName: "Masterpoint Resources Limited",
+  legalName: "Masterpoint Resources",
   tradingName: "Masterpoint",
   slogan: "Meeting the test of eternal beauty.",
   founded: 2014,

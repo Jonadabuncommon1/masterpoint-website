@@ -7,7 +7,7 @@ import { whatsappLink } from "@/lib/whatsapp";
 export const metadata: Metadata = {
   title: "Frequently Asked Questions",
   description:
-    "Answers to the questions clients most often ask before starting a project or placing a materials order with Masterpoint Resources Ltd.",
+    "Answers to the questions clients most often ask before starting a project or placing a materials order with Masterpoint Resources.",
 };
 
 export default function FAQPage() {

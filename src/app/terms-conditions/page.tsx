@@ -5,7 +5,7 @@ import { company } from "@/data/company";
 export const metadata: Metadata = {
   title: "Terms and Conditions",
   description:
-    "The terms and conditions governing construction contracts and building materials orders with Masterpoint Resources Ltd, Nigeria's building contractor and materials supplier. Transparent, fair, and built to protect you.",
+    "The terms and conditions governing construction contracts and building materials orders with Masterpoint Resources, Nigeria's building contractor and materials supplier. Transparent, fair, and built to protect you.",
 };
 
 const lastUpdated = "14 September 2026";

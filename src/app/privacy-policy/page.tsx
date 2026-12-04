@@ -5,7 +5,7 @@ import { company } from "@/data/company";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Read the privacy and confidentiality policy of Masterpoint Resources Ltd, Nigeria's building contractor and building materials supplier. We protect your plans, personal details, and data.",
+    "Read the privacy and confidentiality policy of Masterpoint Resources, Nigeria's building contractor and building materials supplier. We protect your plans, personal details, and data.",
 };
 
 const lastUpdated = "14 September 2026";
