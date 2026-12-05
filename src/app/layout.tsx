@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     "roofing contractor Nigeria",
     "building materials delivery Nigeria",
     "construction services Nigeria",
-    "Masterpoint Resources",
+    "Masterpoint Resources Ltd",
   ],
   icons: {
     icon: "/images/logo/masterpoint-icon.png",
